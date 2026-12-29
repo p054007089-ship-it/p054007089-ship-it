@@ -5,7 +5,7 @@ Independent open-core toolbox for **Godot 4 / Unity** developers, **MCP / AI cod
 <p align="center">
   <strong><a href="https://itch.io/c/8748367/free-browser-dev-productivity-tools-zero-signup" target="_blank" rel="noopener">&#9654; Launch Free Browser Tools on itch.io (No Signup)</a></strong>
   &nbsp;&middot;&nbsp;
-  <a href="https://itch.io/s/251082/complete-indie-retro-game-dev-6-pack-mega-bundle-cc0" target="_blank" rel="noopener">6-Pack CC0 GameDev Bundle ($9.99 &middot; 51% Off)</a>
+  <a href="https://itch.io/s/251082/complete-indie-retro-game-dev-6-pack-mega-bundle-cc0" target="_blank" rel="noopener">6-Pack CC0 GameDev Bundle ($4.99 &middot; 58% Off)</a>
   &nbsp;&middot;&nbsp;
   <a href="https://hocheung5.gumroad.com/l/ai-builder-signal-daily" target="_blank" rel="noopener">Daily AI Signal Briefing ($2.88/mo)</a>
 </p>
@@ -14,12 +14,12 @@ Independent open-core toolbox for **Godot 4 / Unity** developers, **MCP / AI cod
 
 | Tool | What it fixes | Try / Full Edition |
 | :--- | :--- | :--- |
-| **[godot4-pipeline-mcp-lite](https://github.com/p054007089-ship-it/godot4-pipeline-mcp-lite)** | Catch fake `uid://`, Godot 3→4 `.gdshader` bugs & missing `res://` paths (CLI + 2-tool stdio MCP) | [Free Browser &amp; Pro ($6.99)](https://p054007089.itch.io/godotpipe-mcp-godot4-pipeline) |
-| **[mcp-config-doctor-lite](https://github.com/p054007089-ship-it/mcp-config-doctor-lite)** | Lint `mcpServers` JSON configs & estimate `CLAUDE.md` / `AGENTS.md` prompt bloat (read-only CLI + MCP) | [Free Browser &amp; Pro ($6.99)](https://p054007089.itch.io/mcp-config-doctor) |
-| **[game-localization-qa-lite](https://github.com/p054007089-ship-it/game-localization-qa-lite)** | Catch broken CSV quoting, dropped `{0}`/`%s` placeholders & missing keys offline | [Pro Studio ($4.99)](https://p054007089.itch.io/game-localization-string-studio) |
-| **[cc0-retro-gamedev-starter-kit](https://github.com/p054007089-ship-it/cc0-retro-gamedev-starter-kit)** | Free starter samples: 30 SFX, 4 VFX sheets, 3 chiptune loops (WAV/OGG/PNG/MIDI) | [6-Pack Bundle ($9.99)](https://itch.io/s/251082/complete-indie-retro-game-dev-6-pack-mega-bundle-cc0) |
-| **[sprite-packer-hitbox-lite](https://github.com/p054007089-ship-it/sprite-packer-hitbox-lite)** | 2D atlas packing, pivot & hitbox editor with Godot 4 `.tres` export | [Pro Studio ($5.99)](https://p054007089.itch.io/sprite-packer-hitbox-godot4-studio) |
-| **[pixel-bitmap-font-studio-lite](https://github.com/p054007089-ship-it/pixel-bitmap-font-studio-lite)** | Crisp pixel bitmap font generator & Godot 4 / Unity export | [Pro Pack ($4.99)](https://p054007089.itch.io/pixel-bitmap-font-studio) |
+| **[godot4-pipeline-mcp-lite](https://github.com/p054007089-ship-it/godot4-pipeline-mcp-lite)** | Catch fake `uid://`, Godot 3→4 `.gdshader` bugs & missing `res://` paths (CLI + 2-tool stdio MCP) | [Free Browser &amp; Pro ($2.99)](https://p054007089.itch.io/godotpipe-mcp-godot4-pipeline) |
+| **[mcp-config-doctor-lite](https://github.com/p054007089-ship-it/mcp-config-doctor-lite)** | Lint `mcpServers` JSON configs & estimate `CLAUDE.md` / `AGENTS.md` prompt bloat (read-only CLI + MCP) | [Free Browser &amp; Pro ($2.99)](https://p054007089.itch.io/mcp-config-doctor) |
+| **[game-localization-qa-lite](https://github.com/p054007089-ship-it/game-localization-qa-lite)** | Catch broken CSV quoting, dropped `{0}`/`%s` placeholders & missing keys offline | [Pro Studio ($1.99)](https://p054007089.itch.io/game-localization-string-studio) |
+| **[cc0-retro-gamedev-starter-kit](https://github.com/p054007089-ship-it/cc0-retro-gamedev-starter-kit)** | Free starter samples: 30 SFX, 4 VFX sheets, 3 chiptune loops (WAV/OGG/PNG/MIDI) | [6-Pack Bundle ($4.99)](https://itch.io/s/251082/complete-indie-retro-game-dev-6-pack-mega-bundle-cc0) |
+| **[sprite-packer-hitbox-lite](https://github.com/p054007089-ship-it/sprite-packer-hitbox-lite)** | 2D atlas packing, pivot & hitbox editor with Godot 4 `.tres` export | [Pro Studio ($2.99)](https://p054007089.itch.io/sprite-packer-hitbox-godot4-studio) |
+| **[pixel-bitmap-font-studio-lite](https://github.com/p054007089-ship-it/pixel-bitmap-font-studio-lite)** | Crisp pixel bitmap font generator & Godot 4 / Unity export | [Pro Pack ($1.99)](https://p054007089.itch.io/pixel-bitmap-font-studio) |
 
 ## Daily Primary-Source Briefing
 
@@ -27,7 +27,7 @@ Independent open-core toolbox for **Godot 4 / Unity** developers, **MCP / AI cod
 
 ## Visual Engineering Showcase
 
-- **[papergrid27-visual-tasks](https://github.com/p054007089-ship-it/papergrid27-visual-tasks)** — Zero-dependency interactive demos & 3D commercial film: **WebGL2 PBR** (12 bp B-DNA molecular studio & `VECTRA-50 f/1.4` optical lens), **pure native SVG** botanical animation (*Camellia japonica*), and **Blender 5.3 Cycles** 3D watch film. [Browse live demos &nearr;](https://p054007089-ship-it.github.io/papergrid27-visual-tasks/)
+- **[papergrid27-visual-tasks](https://github.com/p054007089-ship-it/papergrid27-visual-tasks)** — Zero-dependency interactive studio &amp; 3D films: **AURA NO. 04 v2.1** (`1080p30` WebGL2 PBR tube-amp turntable, `87/100`), **KEPLER K1 v2.0** (Blender 5.3 Cycles 3D watch film, `89/86`), **HELIX-B** (`12 bp B-DNA` WebGL2 PBR, `92/100`), **SOLSTICE HERBARIUM** (pure SVG botanical animation, `90/100`), and **VECTRA-50 f/1.4** (WebGL2 cinema prime lens, `83/100`). [Browse Studio Gallery &nearr;](https://p054007089-ship-it.github.io/papergrid27-visual-tasks/)
 
 ## Honest Scope
 
