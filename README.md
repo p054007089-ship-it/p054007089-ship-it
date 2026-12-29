@@ -1,0 +1,36 @@
+# PaperGrid27 — Zero-Dependency Indie Dev, MCP & Visual Tools
+
+Independent open-core toolbox for **Godot 4 / Unity** developers, **MCP / AI coding** workflows, and **interactive WebGL2 / SVG / Blender 3D** engineering. Everything in our Lite repositories is **MIT-licensed**, **Python 3.9+ stdlib only** (zero pip dependencies), and offline-first.
+
+<p align="center">
+  <strong><a href="https://itch.io/c/8748367/free-browser-dev-productivity-tools-zero-signup" target="_blank" rel="noopener">&#9654; Launch Free Browser Tools on itch.io (No Signup)</a></strong>
+  &nbsp;&middot;&nbsp;
+  <a href="https://itch.io/s/251082/complete-indie-retro-game-dev-6-pack-mega-bundle-cc0" target="_blank" rel="noopener">6-Pack CC0 GameDev Bundle ($9.99 &middot; 51% Off)</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://hocheung5.gumroad.com/l/ai-builder-signal-daily" target="_blank" rel="noopener">Daily AI Signal Briefing ($2.88/mo)</a>
+</p>
+
+## Featured Open-Core Tools
+
+| Tool | What it fixes | Try / Full Edition |
+| :--- | :--- | :--- |
+| **[godot4-pipeline-mcp-lite](https://github.com/p054007089-ship-it/godot4-pipeline-mcp-lite)** | Catch fake `uid://`, Godot 3→4 `.gdshader` bugs & missing `res://` paths (CLI + 2-tool stdio MCP) | [Free Browser &amp; Pro ($6.99)](https://p054007089.itch.io/godotpipe-mcp-godot4-pipeline) |
+| **[mcp-config-doctor-lite](https://github.com/p054007089-ship-it/mcp-config-doctor-lite)** | Lint `mcpServers` JSON configs & estimate `CLAUDE.md` / `AGENTS.md` prompt bloat (read-only CLI + MCP) | [Free Browser &amp; Pro ($6.99)](https://p054007089.itch.io/mcp-config-doctor) |
+| **[game-localization-qa-lite](https://github.com/p054007089-ship-it/game-localization-qa-lite)** | Catch broken CSV quoting, dropped `{0}`/`%s` placeholders & missing keys offline | [Pro Studio ($4.99)](https://p054007089.itch.io/game-localization-string-studio) |
+| **[cc0-retro-gamedev-starter-kit](https://github.com/p054007089-ship-it/cc0-retro-gamedev-starter-kit)** | Free starter samples: 30 SFX, 4 VFX sheets, 3 chiptune loops (WAV/OGG/PNG/MIDI) | [6-Pack Bundle ($9.99)](https://itch.io/s/251082/complete-indie-retro-game-dev-6-pack-mega-bundle-cc0) |
+| **[sprite-packer-hitbox-lite](https://github.com/p054007089-ship-it/sprite-packer-hitbox-lite)** | 2D atlas packing, pivot & hitbox editor with Godot 4 `.tres` export | [Pro Studio ($5.99)](https://p054007089.itch.io/sprite-packer-hitbox-godot4-studio) |
+| **[pixel-bitmap-font-studio-lite](https://github.com/p054007089-ship-it/pixel-bitmap-font-studio-lite)** | Crisp pixel bitmap font generator & Godot 4 / Unity export | [Pro Pack ($4.99)](https://p054007089.itch.io/pixel-bitmap-font-studio) |
+
+## Daily Primary-Source Briefing
+
+- **[AI Builder &amp; MCP Signal Daily (`daily-ai-signal-digest`)](https://github.com/p054007089-ship-it/daily-ai-signal-digest)** — Free public Top-5 archive of official RSS/Atom/JSON AI engineering releases (every link live-checked `HTTP 200`, zero social scraping, short excerpts only). Full 4-track daily edition: **[$2.88/mo or $25/yr on Gumroad](https://hocheung5.gumroad.com/l/ai-builder-signal-daily)**.
+
+## Visual Engineering Showcase
+
+- **[papergrid27-visual-tasks](https://github.com/p054007089-ship-it/papergrid27-visual-tasks)** — Zero-dependency interactive demos & 3D commercial film: **WebGL2 PBR** (12 bp B-DNA molecular studio & `VECTRA-50 f/1.4` optical lens), **pure native SVG** botanical animation (*Camellia japonica*), and **Blender 5.3 Cycles** 3D watch film. [Browse live demos &nearr;](https://p054007089-ship-it.github.io/papergrid27-visual-tasks/)
+
+## Honest Scope
+
+- All tools run offline with zero telemetry and zero third-party Python dependencies.
+- AI coding and curation assistants are used during authoring and pipeline maintenance.
+- Free Lite repositories are MIT-licensed; paid editions live on [itch.io](https://p054007089.itch.io) and [Gumroad](https://hocheung5.gumroad.com).
