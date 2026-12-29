@@ -27,7 +27,7 @@ Independent open-core toolbox for **Godot 4 / Unity** developers, **MCP / AI cod
 
 ## Visual Engineering Showcase
 
-- **[papergrid27-visual-tasks](https://github.com/p054007089-ship-it/papergrid27-visual-tasks)** — Zero-dependency interactive studio &amp; 3D films: **AURA NO. 04 v2.1** (`1080p30` WebGL2 PBR tube-amp turntable, `87/100`), **KEPLER K1 v2.0** (Blender 5.3 Cycles 3D watch film, `89/86`), **HELIX-B** (`12 bp B-DNA` WebGL2 PBR, `92/100`), **SOLSTICE HERBARIUM** (pure SVG botanical animation, `90/100`), and **VECTRA-50 f/1.4** (WebGL2 cinema prime lens, `83/100`). [Browse Studio Gallery &nearr;](https://p054007089-ship-it.github.io/papergrid27-visual-tasks/)
+- **[papergrid27-visual-tasks](https://github.com/p054007089-ship-it/papergrid27-visual-tasks)** — Zero-dependency interactive studio &amp; 3D films: **AURA NO. 04 v2.1** (`1080p30` WebGL2 PBR tube-amp turntable, `87/100`), **KEPLER K1 v2.1** (Blender 5.3 Cycles 3D watch film w/ live OLED ticking, `89/100`), **NOIR VAULT** (PlayCanvas 2.25.0 3D stealth heist, `89/100`, `9/9 QA`), **SOLAR STRIDE** (PlayCanvas 2.25.0 3D parkour racer, `89/100`, `10/10 QA`), **HELIX-B** (`12 bp B-DNA` WebGL2 PBR, `92/100`), **SOLSTICE HERBARIUM** (pure SVG botanical animation, `90/100`), and **VECTRA-50 f/1.4** (WebGL2 cinema prime lens, `83/100`). [Browse Studio Gallery &nearr;](https://p054007089-ship-it.github.io/papergrid27-visual-tasks/)
 
 ## Honest Scope
 
